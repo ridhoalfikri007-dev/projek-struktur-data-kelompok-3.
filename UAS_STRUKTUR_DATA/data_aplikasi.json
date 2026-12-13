@@ -1,0 +1,184 @@
+{
+    "paket": [
+        {
+            "id": "PKT002",
+            "barang": "Printer",
+            "berat": "3,5",
+            "tujuan": "Siak",
+            "status": "Dikirim"
+        },
+        {
+            "id": "PKT001",
+            "barang": "Laptop",
+            "berat": 2.0,
+            "tujuan": "Kampar",
+            "status": "Menunggu"
+        },
+        {
+            "id": "PKT003",
+            "barang": "Keranjang",
+            "berat": 2.0,
+            "tujuan": "Pekanbaru",
+            "status": "Dalam Perjalanan"
+        },
+        {
+            "id": "PKT004",
+            "barang": "Monitor",
+            "berat": 4.0,
+            "tujuan": "Dumai",
+            "status": "Menunggu"
+        },
+        {
+            "id": "PKT005",
+            "barang": "Keyboard",
+            "berat": 0.8,
+            "tujuan": "Bengkalis",
+            "status": "Menunggu"
+        },
+        {
+            "id": "PKT006",
+            "barang": "Mouse",
+            "berat": 0.3,
+            "tujuan": "Pelelawan",
+            "status": "Menunggu"
+        },
+        {
+            "id": "PKT007",
+            "barang": "Kipas Angin",
+            "berat": 3.0,
+            "tujuan": "Rokan Hulu",
+            "status": "Menunggu"
+        },
+        {
+            "id": "PKT008",
+            "barang": "Rice Cooker",
+            "berat": 2.5,
+            "tujuan": "Kuantan Singingi",
+            "status": "Menunggu"
+        },
+        {
+            "id": "PKT009",
+            "barang": "Meja Lipat",
+            "berat": 5.0,
+            "tujuan": "Indragiri Hilir",
+            "status": "Menunggu"
+        },
+        {
+            "id": "PKT010",
+            "barang": "Speker",
+            "berat": 1.2,
+            "tujuan": "Rokan Hilir",
+            "status": "Menunggu"
+        }
+    ],
+    "pelanggan": [
+        {
+            "id": "PLG001",
+            "nama": "Adel",
+            "kontak": "081111111111"
+        },
+        {
+            "id": "PLG002",
+            "nama": "Fikri",
+            "kontak": "082222222222"
+        },
+        {
+            "id": "PLG003",
+            "nama": "Siti Aminah",
+            "kontak": "083333333333"
+        },
+        {
+            "id": "PLG004",
+            "nama": "Andi Saputra",
+            "kontak": "084444444444"
+        },
+        {
+            "id": "PLG005",
+            "nama": "Rina",
+            "kontak": "085555555555"
+        },
+        {
+            "id": "PLG006",
+            "nama": "Dimas",
+            "kontak": "086666666666"
+        },
+        {
+            "id": "PLG007",
+            "nama": "Putri",
+            "kontak": "087777777777"
+        },
+        {
+            "id": "PLG008",
+            "nama": "Fajar",
+            "kontak": "088888888888"
+        },
+        {
+            "id": "PLG009",
+            "nama": "Nabila",
+            "kontak": "089999999999"
+        },
+        {
+            "id": "PLG010",
+            "nama": "Rizky",
+            "kontak": "081234567890"
+        }
+    ],
+    "riwayat": [
+        "Paket PKT003 ditambahkan.",
+        "Paket PKT004 ditambahkan.",
+        "Paket PKT004 dihapus.",
+        "Paket PKT004 ditambahkan.",
+        "Paket PKT005 ditambahkan.",
+        "Paket PKT006 ditambahkan.",
+        "Paket PKT007 ditambahkan.",
+        "Paket PKT008 ditambahkan.",
+        "Paket PKT009 ditambahkan.",
+        "Paket PKT010 ditambahkan.",
+        "Undo: status paket PKT001 dikembalikan menjadi Menunggu.",
+        "PKT003: status Menunggu menjadi Dalam Perjalanan"
+    ],
+    "antrean": [
+        "PKT002",
+        "PKT003",
+        "PKT004",
+        "PKT005",
+        "PKT006",
+        "PKT007",
+        "PKT008",
+        "PKT009",
+        "PKT010"
+    ],
+    "graph": {
+        "Gudang A": [
+            "Gudang B",
+            "Gudang C"
+        ],
+        "Gudang B": [
+            "Gudang A",
+            "Gudang D"
+        ],
+        "Gudang C": [
+            "Gudang A"
+        ],
+        "Gudang D": [
+            "Gudang B"
+        ]
+    },
+    "stack": [
+        {
+            "id_paket": "PKT002",
+            "status_lama": "Menunggu",
+            "status_baru": "Diproses"
+        },
+        {
+            "id_paket": "PKT002",
+            "status_lama": "Diproses",
+            "status_baru": "Dikirim"
+        },
+        {
+            "id_paket": "PKT003",
+            "status_lama": "Menunggu",
+            "status_baru": "Dalam Perjalanan"
+        }
+    ]
+}
